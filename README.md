@@ -32,8 +32,8 @@ Além da arquitetura corporativa, desenvolvo pipelines de dados, sistemas orient
 
 [![SAP Certified Associate - Backend Developer, SAP Cloud Application Programming Model](https://images.credly.com/size/200x200/images/7a88f992-5146-4f98-b241-50526a2e0fed/image.png)](https://www.credly.com/badges/7a88f992-5146-4f98-b241-50526a2e0fed/public_url)
 
-- **SAP Certified Associate — Backend Developer, SAP Cloud Application Programming Model (CAP)** *(06/2024)* — [verificar credencial →](https://www.credly.com/earner/earned/badge/7a88f992-5146-4f98-b241-50526a2e0fed)
-- **SAP Certified — SAP Cloud & ABAP RAP** *(2026)*
+**SAP Certified Associate — Backend Developer, SAP Cloud Application Programming Model**
+Emitida em 06/2024 — [verificar credencial digital →](https://www.credly.com/earner/earned/badge/7a88f992-5146-4f98-b241-50526a2e0fed)
 
 ---
 
