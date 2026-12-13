@@ -8,6 +8,9 @@ Sou formado em Engenharia da Computação pela UCL (2026) e tenho a certificaç�
 SAP Certified Associate - Backend Developer, SAP Cloud Application Programming Model (06/2024),
 [verificável no Credly](https://www.credly.com/badges/7a88f992-5146-4f98-b241-50526a2e0fed/public_url).
 
+Tenho um artigo aceito no ISCAIE 2025 comparando o desempenho preditivo de lógica fuzzy e de
+redes neurais artificiais.
+
 ## Onde trabalhei
 
 **Coinov** · Consultor SAP / Desenvolvedor ABAP · jul/2023 até hoje
