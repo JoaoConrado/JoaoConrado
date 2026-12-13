@@ -46,32 +46,36 @@ Suporte técnico, troubleshooting e manutenção de bancos MySQL.
 - APIs que aguentam falha: idempotência, retry, circuit breaker, OAuth2 e DLQ. Apliquei isso no
   FieldLink, um software meu.
 
-## Estudando agora
+## Stack
 
-Uma trilha de seis projetos RAP no SAP BTP ABAP Environment, cada um cobrindo um tema:
+### SAP
 
-- [abap-rap-managed-draft](https://github.com/JoaoConrado/abap-rap-managed-draft): managed com draft,
-  actions, validações, feature control e DCL
-- [abap-rap-managed-vs-unmanaged](https://github.com/JoaoConrado/abap-rap-managed-vs-unmanaged): o
-  mesmo BO em managed, unmanaged e managed with unmanaged save
-- [abap-rap-custom-entity-http](https://github.com/JoaoConrado/abap-rap-custom-entity-http): custom entity com
-  chamada HTTP, retry com backoff e cache
-- [abap-rap-business-events](https://github.com/JoaoConrado/abap-rap-business-events): business events e
-  callback idempotente
-- [abap-cloud-bgpf-application-jobs](https://github.com/JoaoConrado/abap-cloud-bgpf-application-jobs): bgPF, polling com
-  delta e reconciliação em jobs
-- [abap-cds-analytical-query](https://github.com/JoaoConrado/abap-cds-analytical-query): dimensões, cubo e query
-  analítica
+- ABAP 7.4+ e ABAP Cloud, ABAP RAP (managed, unmanaged, business events), CDS e OData V2/V4
+- SAP BTP, SAP CPI/Integration Suite, Event Mesh e SAP CAP
+- RFC/BAPI, SAP Connector (NCo/.NET) e abapGit
 
-## Ferramentas
+### Backend
 
-- Linguagens: ABAP, Python, C#, Dart, SQL, JavaScript
-- SAP: ABAP RAP, SAP CAP (CDS), CPI/Integration Suite, SAP BTP, OData
-- Frameworks: .NET Core / ASP.NET Core, Django, Flutter
-- Bancos e busca: SAP HANA, PostgreSQL (com pgvector), SQL Server, MySQL, Pinecone,
-  ElasticSearch
-- Cloud e DevOps: GCP, Azure, GitHub, abapGit, Azure DevOps
-- IA: integração com LLMs (Claude, Gemini), RAG com busca vetorial e fluxos analíticos
+- Python com Django, Flask e FastAPI
+- C# com .NET Core e ASP.NET Core
+- Node.js e TypeScript
+- APIs REST e mensageria (Azure Queue)
+- Dart com Flutter para mobile
+
+### Dados
+
+- SAP HANA, PostgreSQL com pgvector, SQL Server e MySQL
+- Redis, ElasticSearch, Pinecone e ChromaDB
+
+### IA
+
+- Integração com LLMs (Claude, Gemini), RAG com busca vetorial e agentes
+- Python com Pandas, Polars e NumPy para análise de dados
+
+### Cloud e DevOps
+
+- GCP e Azure
+- Docker, NGINX, Terraform, GitHub Actions e Azure DevOps
 
 Português nativo, inglês B2 (cursando C1).
 
