@@ -50,17 +50,17 @@ Suporte técnico, troubleshooting e manutenção de bancos MySQL.
 
 Uma trilha de seis projetos RAP no SAP BTP ABAP Environment, cada um cobrindo um tema:
 
-- [rap-01-diario-snote](https://github.com/JoaoConrado/rap-01-diario-snote): managed com draft,
+- [abap-rap-managed-draft](https://github.com/JoaoConrado/abap-rap-managed-draft): managed com draft,
   actions, validações, feature control e DCL
-- [rap-02-managed-vs-unmanaged](https://github.com/JoaoConrado/rap-02-managed-vs-unmanaged): o
+- [abap-rap-managed-vs-unmanaged](https://github.com/JoaoConrado/abap-rap-managed-vs-unmanaged): o
   mesmo BO em managed, unmanaged e managed with unmanaged save
-- [rap-03-consulta-cnpj](https://github.com/JoaoConrado/rap-03-consulta-cnpj): custom entity com
+- [abap-rap-custom-entity-http](https://github.com/JoaoConrado/abap-rap-custom-entity-http): custom entity com
   chamada HTTP, retry com backoff e cache
-- [rap-04-event-driven](https://github.com/JoaoConrado/rap-04-event-driven): business events e
+- [abap-rap-business-events](https://github.com/JoaoConrado/abap-rap-business-events): business events e
   callback idempotente
-- [rap-05-async-polling](https://github.com/JoaoConrado/rap-05-async-polling): bgPF, polling com
+- [abap-cloud-bgpf-application-jobs](https://github.com/JoaoConrado/abap-cloud-bgpf-application-jobs): bgPF, polling com
   delta e reconciliação em jobs
-- [rap-06-analitico](https://github.com/JoaoConrado/rap-06-analitico): dimensões, cubo e query
+- [abap-cds-analytical-query](https://github.com/JoaoConrado/abap-cds-analytical-query): dimensões, cubo e query
   analítica
 
 ## Ferramentas
