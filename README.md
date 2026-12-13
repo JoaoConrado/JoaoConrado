@@ -5,7 +5,7 @@
 
 ---
 
-### 🚀 Sobre Mim
+###  Sobre Mim
 
 Engenheiro da Computação com atuação na interseção entre ecossistemas **SAP** e engenharia de software moderna (**Python / .NET / Node.js**). Meu foco é projetar **arquiteturas de integração resilientes** entre o núcleo SAP e sistemas externos seguindo o modelo **Clean Core** (extensibilidade side-by-side, ABAP Cloud, SAP BTP).
 
