@@ -1,72 +1,75 @@
-<div align="center">
-  <h3>Olá, mundo! 👋</h3>
-  <p>Arquiteto de Software & Engenheiro SAP — focado em arquitetura de integração Clean Core, sistemas distribuídos e soluções de IA aplicada.</p>
-</div>
+# João Lucas Conrado
 
----
+Consultor SAP e engenheiro de software em Serra (ES). Trabalho com ABAP RAP, OData e SAP
+Cloud Integration, principalmente com integração entre o SAP e outros sistemas seguindo o
+modelo Clean Core. Fora do SAP, desenvolvo backend em Python e .NET e soluções com LLMs.
 
-###  Sobre Mim
+Sou formado em Engenharia da Computação pela UCL (2026) e tenho a certificação
+SAP Certified Associate - Backend Developer, SAP Cloud Application Programming Model (06/2024),
+[verificável no Credly](https://www.credly.com/badges/7a88f992-5146-4f98-b241-50526a2e0fed/public_url).
 
-Engenheiro da Computação com atuação na interseção entre ecossistemas **SAP** e engenharia de software moderna (**Python / .NET / Node.js**). Meu foco é projetar **arquiteturas de integração resilientes** entre o núcleo SAP e sistemas externos seguindo o modelo **Clean Core** (extensibilidade side-by-side, ABAP Cloud, SAP BTP).
+## Onde trabalhei
 
-Além da arquitetura corporativa, desenvolvo pipelines de dados, sistemas orientados a eventos e soluções de **Machine Learning e IA Generativa** — unindo fundamentação matemática (redes neurais, sistemas fuzzy, modelagem preditiva) à engenharia de produção (RAG, bancos vetoriais, servidores MCP e agentes assíncronos).
+**Coinov** · Consultor SAP / Desenvolvedor ABAP · jul/2023 até hoje
 
----
+Aplicações ABAP RAP em S/4HANA e HANA dentro do Clean Core, serviços OData (SEGW e RAP) e
+integrações pelo SAP CPI. Também mantenho e evoluo ABAP clássico em sintaxe 7.4+, desenho
+integrações orientadas a eventos entre o SAP e sistemas externos, com CQRS e cache quando o
+volume pede, e versiono tudo com abapGit.
 
-### 💼 Experiência
+**HAI** (iniciativa da Coinov para demandas fora do ABAP) · Desenvolvedor Python e IA ·
+jul/2025 a jan/2026
 
-- **Arquiteto de Software & Desenvolvedor SAP BTP** *(2026 – atual)*
-  Desenho de arquitetura **Clean Core**, extensibilidade side-by-side em **SAP BTP**, desenvolvimento **ABAP RAP**, Event Mesh e integração entre S/4HANA e ecossistemas externos.
-- **Coinov** *(jul/2023 – 2026)* — Consultor SAP Sênior / Desenvolvedor ABAP
-  Desenvolvimento **ABAP RAP** sobre S/4HANA e HANA, serviços **OData V2/V4** (Gateway e RAP), integrações via **SAP CPI/Integration Suite**, manutenção de ABAP clássico (Dynpro, ALV, BAPIs, BTEs) em sintaxe 7.4+ e versionamento com **abapGit** para clientes enterprise (Boticário, Siemens, Gonvarri, Atlas, Sinova).
-- **HAI** *(jul/2025 – jan/2026)* — Engenheiro Python & IA
-  Arquitetura de agente analítico em tempo real via WhatsApp sobre **GCP** utilizando pipelines de dados e RAG; plataforma web e bot Telegram para leiloeira de veículos com integrações automatizadas (SERPRO, SENATRAN, buckets GCP e Superbid).
-- **UNIO Digital** *(mar/2022 – jul/2023)* — Analista de Infraestrutura / Desenvolvedor .NET
-  Desenvolvimento de módulos críticos em **.NET Core / ASP.NET Core** (gestão de contas médicas), mensageria assíncrona com **Azure Queue**, indexação com **ElasticSearch** e pipelines no Azure DevOps.
-- **Prosystem** *(dez/2019 – mar/2022)* — Suporte Técnico / Estágio
-  Diagnóstico sistêmico, análise de banco de dados MySQL e manutenção em Visual Studio.
+Bots analíticos com IA integrados ao WhatsApp, rodando no GCP. Uma plataforma e um bot de
+Telegram para leilões, com consultas automáticas ao SERPRO e ao SENATRAN, ingestão de dados no
+GCP e publicação integrada ao portal da Superbid.
 
----
+**UNIO Digital** · Analista de Infraestrutura / Desenvolvedor · mar/2022 a jul/2023
 
-### 🏆 Certificações
+No módulo de gestão de contas médicas de um cliente Unimed, implementei a métrica completa do
+sistema .NET Core com ElasticSearch e mensageria no Azure Queue.
 
-[![SAP Certified Associate - Backend Developer, SAP Cloud Application Programming Model](https://images.credly.com/size/200x200/images/7a88f992-5146-4f98-b241-50526a2e0fed/image.png)](https://www.credly.com/badges/7a88f992-5146-4f98-b241-50526a2e0fed/public_url)
+**Prosystem** · Técnico de Suporte / Estagiário · dez/2019 a mar/2022
 
-**SAP Certified Associate — Backend Developer, SAP Cloud Application Programming Model**
-Emitida em 06/2024 — [verificar credencial digital →](https://www.credly.com/earner/earned/badge/7a88f992-5146-4f98-b241-50526a2e0fed)
+Suporte técnico, troubleshooting e manutenção de bancos MySQL.
 
----
+## No que eu foco
 
-### 🧩 Arquitetura & Engenharia de Sistemas
+- Integração SAP com sistemas não SAP: OData, RFC/BAPI, SAP Connector (NCo/.NET),
+  CPI/Integration Suite e Event Mesh.
+- Extensões Clean Core: ABAP Cloud, RAP e extensões side-by-side no SAP BTP.
+- Arquitetura orientada a eventos e CQRS: RAP business events, leitura em cache e consistência
+  eventual.
+- APIs que aguentam falha: idempotência, retry, circuit breaker, OAuth2 e DLQ. Apliquei isso no
+  FieldLink, um software meu.
 
-- **Ecossistema SAP & Clean Core**: ABAP Cloud, ABAP RAP (Business Events, Behavior Definitions), CDS Views, OData V2/V4, RFC/BAPI, SAP Connector (NCo/.NET), SAP Integration Suite (CPI), Event Mesh e SAP BTP (Cloud Foundry / Kyma).
-- **Sistemas Distribuídos & Resiliência**: Arquiteturas orientadas a eventos, CQRS, idempotência, retry com exponential backoff, circuit breaker, dead-letter queues (DLQ), correlation-id e OAuth2 — aplicados em produção no **FieldLink**.
-- **Automação & Ferramentas de Engenharia**: Desenvolvimento de servidores **MCP (Model Context Protocol)** em Node.js integrando LLMs diretamente a APIs do Eclipse ADT, cofres de credenciais e serialização automatizada de pacotes **abapGit**.
+## Estudando agora
 
----
+Uma trilha de seis projetos RAP no SAP BTP ABAP Environment, cada um cobrindo um tema:
 
-### 🧠 Inteligência Artificial, Machine Learning & Dados
+- [rap-01-diario-snote](https://github.com/JoaoConrado/rap-01-diario-snote): managed com draft,
+  actions, validações, feature control e DCL
+- [rap-02-managed-vs-unmanaged](https://github.com/JoaoConrado/rap-02-managed-vs-unmanaged): o
+  mesmo BO em managed, unmanaged e managed with unmanaged save
+- [rap-03-consulta-cnpj](https://github.com/JoaoConrado/rap-03-consulta-cnpj): custom entity com
+  chamada HTTP, retry com backoff e cache
+- [rap-04-event-driven](https://github.com/JoaoConrado/rap-04-event-driven): business events e
+  callback idempotente
+- [rap-05-async-polling](https://github.com/JoaoConrado/rap-05-async-polling): bgPF, polling com
+  delta e reconciliação em jobs
+- [rap-06-analitico](https://github.com/JoaoConrado/rap-06-analitico): dimensões, cubo e query
+  analítica
 
-- **IA Generativa & RAG**: Arquitetura de recuperação aumentada por geração (RAG), chunking semântico, geração de embeddings, busca vetorial (**Pinecone / ChromaDB**), orquestração assíncrona de webhooks/filas para agentes conversacionais e engenharia de contexto.
-- **Machine Learning & Modelagem Preditiva**: Redes Neurais Artificiais (**MLP**, funções de ativação ReLU/Sigmoid/Softmax, otimizadores **Adam/AdamW**, controle de viés-variância e regularização), **Sistemas de Inferência Fuzzy (ANFIS)**, ensembles baseados em árvores (**Random Forest**), SVM e KNN.
-- **Avaliação & Engenharia de Dados**: Pipelines de ETL e análise tabular de alta performance (**Python, Polars, Pandas, NumPy**), validação estatística e análise de métricas de classificação/regressão (Matriz de Confusão, Precision, Recall, F1-Score, ROC-AUC, RMSE, $R^2$).
-- **Pesquisa Publicada**: Artigo aceito no **ISCAIE 2025** comparando desempenho preditivo entre **Lógica Fuzzy e Redes Neurais Artificiais (RNAs)**, além de pesquisa aplicada em conversão de drones autônomos utilizando **C, ROS e Gazebo**.
+## Ferramentas
 
----
+- Linguagens: ABAP, Python, C#, Dart, SQL, JavaScript
+- SAP: ABAP RAP, SAP CAP (CDS), CPI/Integration Suite, SAP BTP, OData
+- Frameworks: .NET Core / ASP.NET Core, Django, Flutter
+- Bancos e busca: SAP HANA, PostgreSQL (com pgvector), SQL Server, MySQL, Pinecone,
+  ElasticSearch
+- Cloud e DevOps: GCP, Azure, GitHub, abapGit, Azure DevOps
+- IA: integração com LLMs (Claude, Gemini), RAG com busca vetorial e fluxos analíticos
 
-### 🛠️ Stack Tecnológica
+Português nativo, inglês B2 (cursando C1).
 
-| Categoria | Tecnologias |
-| :--- | :--- |
-| **Core & Backend** | ABAP (7.4+ / Cloud / RAP), Python (FastAPI, Django, Flask), C# (.NET Core / ASP.NET Core), Node.js, TypeScript |
-| **Sistemas & Controle** | C, C++, MATLAB, LabVIEW, ROS, Microcontroladores (Arduino / PIC), CLP (Siemens LOGO!) |
-| **Dados & Vetores** | SAP HANA, PostgreSQL, SQL Server, MySQL, Redis, Pinecone, ChromaDB, ElasticSearch |
-| **Cloud, Infra & DevOps** | SAP BTP, GCP, Azure, Docker / Docker Compose, Terraform, NGINX, GitHub Actions, abapGit |
-
----
-
-### 🌐 Contato & Idiomas
-
-📍 Serra - ES, Brasil  |  ✉️ [joaolucasc@ucl.br](mailto:joaolucasc@ucl.br)  |  🐙 [github.com/JoaoConrado](https://github.com/JoaoConrado)
-
-**Idiomas:** Português (Nativo) · Inglês (C2 Listening/Reading · C1 Writing · B2 Speaking)
+Contato: jlucasconrado10@gmail.com
