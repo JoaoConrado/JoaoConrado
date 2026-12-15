@@ -46,26 +46,6 @@ Suporte técnico, troubleshooting e manutenção de bancos MySQL.
 - APIs que aguentam falha: idempotência, retry, circuit breaker, OAuth2 e DLQ. Apliquei isso no
   FieldLink, um software meu.
 
-## Projetos de estudo em RAP e CAP
-
-Uma trilha de projetos que montei para praticar ABAP Cloud no BTP. Cada repositório tem um README
-com as decisões e um MANUAL com o passo a passo de ativação, e o abaplint roda a cada push.
-
-- [abap-rap-managed-draft](https://github.com/JoaoConrado/abap-rap-managed-draft): BO managed
-  com draft, validações, actions e feature control.
-- [abap-rap-managed-vs-unmanaged](https://github.com/JoaoConrado/abap-rap-managed-vs-unmanaged):
-  o mesmo BO em managed, unmanaged e managed com save próprio sobre um legado.
-- [abap-rap-custom-entity-http](https://github.com/JoaoConrado/abap-rap-custom-entity-http):
-  custom entity consultando uma API externa, com retry, backoff e cache.
-- [abap-rap-business-events](https://github.com/JoaoConrado/abap-rap-business-events): business
-  events com callback idempotente pela Web API.
-- [sap-cap-event-consumer](https://github.com/JoaoConrado/sap-cap-event-consumer): o consumidor
-  desse evento em CAP, com inbox idempotente.
-- [abap-cloud-bgpf-application-jobs](https://github.com/JoaoConrado/abap-cloud-bgpf-application-jobs):
-  processamento assíncrono com bgPF, polling com delta e reconciliação em Application Jobs.
-- [abap-cds-analytical-query](https://github.com/JoaoConrado/abap-cds-analytical-query): modelo
-  analítico em CDS com cubo, dimensões e query.
-
 ## Stack
 
 ### SAP
